@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { supabase } from '../../lib/supabase';
 
-export default function RecruiterLogin() {
+function RecruiterLogin() {
   const [isSignup, setIsSignup] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -149,3 +149,5 @@ export default function RecruiterLogin() {
     </div>
   );
 }
+
+export default RecruiterLogin;
